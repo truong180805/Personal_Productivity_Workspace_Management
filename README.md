@@ -91,7 +91,7 @@ Backend hiện tổ chức theo **Routes → Controllers → Prisma Client → P
 
 ```bash
 git clone <URL_REPOSITORY_CUA_BAN>
-cd SA25-26_ClassN01_Group-7-main
+cd Personal_Productivity_Workspace_Management-main
 ```
 
 Nếu tải ZIP từ GitHub, giải nén và mở terminal trong **thư mục gốc** chứa `Backend/`, `frontend/` và `extension/`. Thay dòng `cd` bằng tên thư mục thực tế nếu khác.
